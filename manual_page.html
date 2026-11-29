@@ -1,0 +1,339 @@
+<!-- wp:html -->
+<section class="hero" aria-labelledby="page-h">
+  <div class="wrap stack">
+    <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/tools/">Free Tools</a></li><li><a href="/wayfinder/">Wayfinder</a></li><li><span aria-current="page">User manual</span></li></ol></nav>
+    <h1 id="page-h">Wayfinder Menu user manual</h1>
+    <p class="lead">How to install Wayfinder Menu, build your menus, and use hotkeys, auto strings and app-specific menus.</p>
+    <p class="meta"><span>For version 2.3.0</span><span>Windows</span></p>
+    <div class="btn-row"><a class="btn btn-primary" href="/wayfinder/">Download Wayfinder</a></div>
+  </div>
+</section>
+<!-- /wp:html -->
+
+<!-- wp:html -->
+<section class="band" aria-label="Manual">
+  <div class="wrap">
+    <div class="prose">
+<nav class="toc" aria-labelledby="toc-h">
+<h2 id="toc-h">On this page</h2>
+<ul><li><a href="#what">What Wayfinder Menu does</a></li><li><a href="#keys">Keyboard commands</a></li><li><a href="#install">Install and first run</a></li><li><a href="#menu">The main menu</a></li><li><a href="#adding">Adding items</a></li><li><a href="#context">Menus for an app or website</a></li><li><a href="#categories">Categories</a></li><li><a href="#hotkeys">Hotkeys for programs</a></li><li><a href="#autostrings">Auto strings</a></li><li><a href="#quickref">Quick Reference</a></li><li><a href="#settings">Settings</a></li><li><a href="#updates">Updates</a></li><li><a href="#data">Your data files</a></li><li><a href="#accessibility">Screen reader and low vision notes</a></li><li><a href="#trouble">Troubleshooting</a></li><li><a href="#examples">Examples</a></li><li><a href="#help">Help</a></li></ul>
+</nav>
+      <h2 id="what">What Wayfinder Menu does</h2>
+      <p>Wayfinder Menu is a keyboard launcher and text expander. Press one hotkey and a menu of your own items opens: folders, files, websites, email messages, notes and keystrokes. You can also give any program its own hotkey, and set up short triggers that expand into longer text as you type.</p>
+      <p>Wayfinder Menu also knows which app or website you are in. You can keep a separate set of items for each one and open just that set with a second hotkey.</p>
+      <p>Everything runs from the keyboard, and everything you add is saved in plain text files that you can back up or move to another computer.</p>
+      <h2 id="keys">Keyboard commands</h2>
+      <p>These are the defaults. All of them can be changed in Settings.</p>
+      <table>
+      <thead>
+      <tr>
+      <th scope="col">Command</th>
+      <th scope="col">Default keys</th>
+      </tr>
+      </thead>
+      <tbody>
+      <tr>
+      <td>Open the main menu</td>
+      <td>Windows + Space</td>
+      </tr>
+      <tr>
+      <td>Open the menu for the current app or website</td>
+      <td>Ctrl + Alt + M</td>
+      </tr>
+      <tr>
+      <td>Create a category for the current app or website</td>
+      <td>Ctrl + Alt + N</td>
+      </tr>
+      <tr>
+      <td>Add an item to the current app or website</td>
+      <td>Ctrl + Alt + A</td>
+      </tr>
+      <tr>
+      <td>Open the Quick Reference</td>
+      <td>Ctrl + Alt + R</td>
+      </tr>
+      <tr>
+      <td>Open the main menu with the mouse</td>
+      <td>Middle mouse button (optional)</td>
+      </tr>
+      </tbody>
+      </table>
+      <h2 id="install">Install and first run</h2>
+      <h3>The program</h3>
+      <ol>
+      <li>Download <strong>wayfinder_menu.exe</strong> from the <a href="/wayfinder/">Wayfinder page</a>. It is code-signed by EyeTech Analytics LLC and needs nothing else installed.</li>
+      <li>Open the file. The First Time Setup window appears.</li>
+      <li>Choose how to run it:</li>
+      <li><strong>Install to Documents folder (Recommended).</strong> Wayfinder Menu copies itself to <code>Documents\Wayfinder Menu</code> and runs from there.</li>
+      <li><strong>Run in portable mode.</strong> Wayfinder Menu creates a folder named <code>Wayfinder Menu</code> next to the file you opened, copies itself into it and runs from there. Nothing is written anywhere else, which suits a USB drive.</li>
+      <li>Choose your preferences: run at Windows startup, create a desktop shortcut, and whether the middle mouse button also opens the menu. The startup and desktop shortcuts apply to the installed mode only.</li>
+      <li>Choose <strong>Continue</strong>. Wayfinder Menu starts and its icon appears in the notification area.</li>
+      </ol>
+      <p>If you close the setup window without choosing, Wayfinder Menu exits and asks again next time.</p>
+      <h3>The script version</h3>
+      <ol>
+      <li>Install <a href="https://www.autohotkey.com/">AutoHotkey v2</a>.</li>
+      <li>Download <strong>wayfinder_menu.zip</strong> and extract it.</li>
+      <li>Open <strong>wayfinder_menu.ahk</strong>. Setup starts the same way.</li>
+      </ol>
+      <h3>Where your data is kept</h3>
+      <ul>
+      <li><strong>Installed:</strong> <code>Documents\Wayfinder Menu</code></li>
+      <li><strong>Portable:</strong> the <code>Wayfinder Menu</code> folder beside the program</li>
+      </ul>
+      <p>To see the exact folder, open the main menu and choose <strong>Edit Menu</strong>, then <strong>Settings</strong>. The Installation section shows it.</p>
+      <h2 id="menu">The main menu</h2>
+      <p>Press Windows + Space. The menu contains:</p>
+      <ul>
+      <li><strong>Instructions:</strong> the built-in help. You can hide this entry in Settings.</li>
+      <li><strong>Edit Menu:</strong> everything for adding and managing items, described below.</li>
+      <li><strong>Your items.</strong> Items in the Main category appear directly in the menu. Every other category appears as a submenu.</li>
+      <li><strong>Exit:</strong> closes Wayfinder Menu.</li>
+      </ul>
+      <p>Use the arrow keys and Enter, or press the underlined letter of a command. In version 2.3.0 every command in the Edit Menu has its own letter.</p>
+      <h3>The tray icon</h3>
+      <p>A single click on the Wayfinder Menu icon in the notification area opens the main menu. A right-click opens a second menu with Show Menu, Settings, Quick Reference, Help, Check for Updates, About Wayfinder Menu, Troubleshooting and Exit.</p>
+      <h2 id="adding">Adding items</h2>
+      <p>Open the main menu and choose <strong>Edit Menu</strong>, then <strong>Add New Menu Item</strong>, then the kind of item. Each one asks for a name to show in the menu and the category to put it in.</p>
+      <table>
+      <thead>
+      <tr>
+      <th scope="col">Item</th>
+      <th scope="col">What it does</th>
+      <th scope="col">What you provide</th>
+      </tr>
+      </thead>
+      <tbody>
+      <tr>
+      <td>Open Folder</td>
+      <td>Opens a folder in File Explorer</td>
+      <td>The folder</td>
+      </tr>
+      <tr>
+      <td>Open File</td>
+      <td>Opens a file with its usual program</td>
+      <td>The file</td>
+      </tr>
+      <tr>
+      <td>Add Website</td>
+      <td>Opens a web page in your browser</td>
+      <td>The address. If you leave out <code>https://</code>, Wayfinder Menu adds it.</td>
+      </tr>
+      <tr>
+      <td>Launch Email</td>
+      <td>Starts a new message in your email program</td>
+      <td>The recipient, and optionally a subject and body</td>
+      </tr>
+      <tr>
+      <td>Add Note</td>
+      <td>Shows text you want to keep handy</td>
+      <td>The text, typed in a multi-line editor</td>
+      </tr>
+      <tr>
+      <td>Send Keystroke</td>
+      <td>Types a key combination into the current window</td>
+      <td>The keys, chosen in the Keystroke Builder</td>
+      </tr>
+      <tr>
+      <td>Assign Hotkey</td>
+      <td>Starts a program or script from anywhere</td>
+      <td>A key combination and the program</td>
+      </tr>
+      <tr>
+      <td>Add Separator</td>
+      <td>Draws a dividing line between groups of items</td>
+      <td>Where to put it</td>
+      </tr>
+      </tbody>
+      </table>
+      <p>Two items in the same menu can share a name. The second is shown with "(2)" after it.</p>
+      <h3>Changing items later</h3>
+      <p>When you have at least one item, the Edit Menu also offers:</p>
+      <ul>
+      <li><strong>Move Item to Category</strong></li>
+      <li><strong>Remove Menu Item</strong></li>
+      <li><strong>Manage Menu Order</strong></li>
+      <li><strong>Edit Note Content</strong></li>
+      </ul>
+      <h2 id="context">Menus for an app or website</h2>
+      <p>Wayfinder Menu calls the app or website you are in the <em>context</em>. For a browser it uses the website's address, such as <code>github.com</code>. For everything else it uses the program, such as <code>winword.exe</code> for Microsoft Word.</p>
+      <ol>
+      <li>Go to the app or website.</li>
+      <li>Press <strong>Ctrl + Alt + N</strong> to create a category for it.</li>
+      <li>Press <strong>Ctrl + Alt + A</strong> to add an item to that category.</li>
+      <li>From then on, press <strong>Ctrl + Alt + M</strong> while you are in that app or website to open only its items.</li>
+      </ol>
+      <p>If you press Ctrl + Alt + M where no category exists yet, Wayfinder Menu asks whether to create one, add an item to a new one, or show the full menu.</p>
+      <p>The context menu also has <strong>Add Item Here</strong> and <strong>Show All Items</strong>.</p>
+      <h2 id="categories">Categories</h2>
+      <p>Open <strong>Edit Menu</strong>, then <strong>Category Management</strong>.</p>
+      <ul>
+      <li><strong>Add New Category</strong></li>
+      <li><strong>Rename Category</strong></li>
+      <li><strong>Delete Category.</strong> If the category has items, Wayfinder Menu asks whether to move them to Main first.</li>
+      <li><strong>List Categories</strong></li>
+      </ul>
+      <p>The Main category cannot be deleted. A category with no items is not shown in the menu.</p>
+      <h2 id="hotkeys">Hotkeys for programs</h2>
+      <p>Open <strong>Edit Menu</strong>, then <strong>Hotkey Management</strong>. The window lists each hotkey and the program it starts.</p>
+      <ul>
+      <li><strong>Add Hotkey:</strong> build the key combination, then pick the program from the list of installed applications or browse to it.</li>
+      <li><strong>Modify Selected:</strong> change the keys or the program.</li>
+      <li><strong>Delete Selected</strong> and <strong>Clear All.</strong></li>
+      </ul>
+      <p>Hotkeys can start programs, shortcuts and scripts, including <code>.ahk</code>, <code>.bat</code>, <code>.cmd</code>, <code>.ps1</code>, <code>.vbs</code>, <code>.js</code> and <code>.py</code> files.</p>
+      <p>In version 2.3.0, changing one hotkey no longer stops the others from working.</p>
+      <h2 id="autostrings">Auto strings</h2>
+      <p>An auto string replaces a short trigger with longer text as you type. For example, typing <code>;sig</code> can insert your email signature.</p>
+      <p>Open <strong>Edit Menu</strong>, then <strong>Auto Strings Management</strong>. Type the trigger word and the replacement text, choose the options, and choose <strong>Add</strong>.</p>
+      <table>
+      <thead>
+      <tr>
+      <th scope="col">Option</th>
+      <th scope="col">Effect</th>
+      </tr>
+      </thead>
+      <tbody>
+      <tr>
+      <td>Normal</td>
+      <td>Expands after you type the trigger and then a space, Enter or punctuation</td>
+      </tr>
+      <tr>
+      <td>Immediate</td>
+      <td>Expands as soon as the trigger is typed</td>
+      </tr>
+      <tr>
+      <td>Case Sensitive</td>
+      <td>The trigger must be typed with the same capital letters</td>
+      </tr>
+      <tr>
+      <td>Inside Words</td>
+      <td>Expands even when the trigger is typed inside another word</td>
+      </tr>
+      <tr>
+      <td>Raw Text</td>
+      <td>Inserts the replacement exactly as written. Use this if the text contains characters such as <code>!</code>, <code>+</code>, <code>^</code>, <code>#</code> or braces.</td>
+      </tr>
+      <tr>
+      <td>No Backspace</td>
+      <td>Leaves the trigger in place and adds the replacement after it</td>
+      </tr>
+      <tr>
+      <td>Omit End Char</td>
+      <td>Does not type the space or punctuation that ended the trigger</td>
+      </tr>
+      </tbody>
+      </table>
+      <p>To change an auto string, select it in the list, edit it and choose <strong>Update</strong>.</p>
+      <h2 id="quickref">Quick Reference</h2>
+      <p>Press <strong>Ctrl + Alt + R</strong> to see all of your hotkeys and auto strings in one window. Press Escape to close it.</p>
+      <h2 id="settings">Settings</h2>
+      <p>Open <strong>Edit Menu</strong>, then <strong>Settings</strong>, or right-click the tray icon and choose Settings.</p>
+      <ul>
+      <li><strong>Launch Hotkey:</strong> the keys that open the main menu.</li>
+      <li><strong>Built-in Hotkeys:</strong> the four context and Quick Reference commands. Each has its own Change button, and <strong>Reset All Four</strong> restores the defaults.</li>
+      <li><strong>Interface Options:</strong> show or hide Instructions in the main menu, and turn the middle mouse button on or off.</li>
+      <li><strong>Installation:</strong> shows whether Wayfinder Menu is installed or portable and where its data is. From here you can turn the startup and desktop shortcuts on or off, install to Documents, switch to portable, or remove the shortcuts with <strong>Uninstall Helpers</strong>.</li>
+      </ul>
+      <p>Choose <strong>Save</strong>. Wayfinder Menu restarts itself so the changes take effect.</p>
+      <h2 id="updates">Updates</h2>
+      <p>Wayfinder Menu checks for a new version a few seconds after it starts. When one is available, a window lists what has changed and offers three choices:</p>
+      <ul>
+      <li><strong>Update Now</strong> downloads the new version, closes Wayfinder Menu, replaces the program and starts it again. Your items and settings are not changed. The previous program is kept beside the new one with <code>.previous</code> added to its name.</li>
+      <li><strong>Remind Me Later</strong> asks again in seven days.</li>
+      <li><strong>Skip This Version</strong> stays quiet until a newer version is released.</li>
+      </ul>
+      <p>To check yourself, choose <strong>Edit Menu</strong>, then <strong>Check for Updates</strong>, or use the same command on the tray icon menu.</p>
+      <p>An update is installed only if it carries a valid code signature from EyeTech Analytics LLC. The script version does not replace itself. Its update window has an Open Download Page button instead.</p>
+      <p>If you download a newer program file and open it while an older copy is installed, Wayfinder Menu offers to update the installed copy.</p>
+      <h2 id="data">Your data files</h2>
+      <table>
+      <thead>
+      <tr>
+      <th scope="col">File</th>
+      <th scope="col">Contents</th>
+      </tr>
+      </thead>
+      <tbody>
+      <tr>
+      <td><code>menu_items.txt</code></td>
+      <td>Your menu items, notes, keystrokes and separators</td>
+      </tr>
+      <tr>
+      <td><code>categories.txt</code></td>
+      <td>Your categories</td>
+      </tr>
+      <tr>
+      <td><code>hotkeys.txt</code></td>
+      <td>Your program hotkeys</td>
+      </tr>
+      <tr>
+      <td><code>autostrings.txt</code></td>
+      <td>Your auto strings</td>
+      </tr>
+      <tr>
+      <td><code>settings.txt</code></td>
+      <td>Your settings</td>
+      </tr>
+      </tbody>
+      </table>
+      <p>Each time a file changes, the previous copy is kept beside it with <code>.bak</code> added to the name.</p>
+      <h3>Back up or move to another computer</h3>
+      <ol>
+      <li>Copy the five <code>.txt</code> files from your data folder to a safe place.</li>
+      <li>On the new computer, install Wayfinder Menu and run it once.</li>
+      <li>Exit Wayfinder Menu, copy your files into its data folder, and start it again.</li>
+      </ol>
+      <h3>Uninstall</h3>
+      <ol>
+      <li>Open Settings and choose <strong>Uninstall Helpers</strong> to remove the startup and desktop shortcuts.</li>
+      <li>Exit Wayfinder Menu.</li>
+      <li>Delete the <code>Wayfinder Menu</code> folder. Wayfinder Menu keeps nothing in the Windows registry.</li>
+      </ol>
+      <h2 id="accessibility">Screen reader and low vision notes</h2>
+      <ul>
+      <li>Every Wayfinder Menu window can be reached with Alt + Tab.</li>
+      <li>Windows use your Windows colors, including high contrast themes.</li>
+      <li>Settings shows hotkeys in words, such as Ctrl+Alt+M.</li>
+      <li>In the update window, focus starts in the list of changes so your screen reader can read it straight away.</li>
+      <li>Windows + Space may already be used by Windows to switch keyboard layouts. If so, change the launch hotkey in Settings.</li>
+      <li>The middle mouse button option takes over the middle button in every program. Turn it off in Settings if you use middle-click for other things.</li>
+      </ul>
+      <h2 id="trouble">Troubleshooting</h2>
+      <p><strong>The menu does not open.</strong> Check that the Wayfinder Menu icon is in the notification area. Then check the launch hotkey in Settings; another program may be using the same keys.</p>
+      <p><strong>A hotkey does not work.</strong> Open Hotkey Management and check that the program path is still correct. Try a different key combination in case another program uses it.</p>
+      <p><strong>Ctrl + Alt + M shows no items.</strong> Create the category first with Ctrl + Alt + N, then add items with Ctrl + Alt + A.</p>
+      <p><strong>An auto string types the wrong characters.</strong> Turn on Raw Text for that auto string.</p>
+      <p><strong>Items are missing after editing a file by hand.</strong> Right-click the tray icon and choose <strong>Troubleshooting</strong>, then <strong>Show File Contents</strong> to look for a damaged line. The <code>.bak</code> file beside each data file holds the previous copy.</p>
+      <p><strong>Version 2.2.0 showed an error and closed when started.</strong> That was a fault in the 2.2.0 program file. Download version 2.3.0.</p>
+      <p>The Troubleshooting menu also has <strong>Reload All Data</strong>, which reads the files again without restarting, and <strong>Show Status</strong>.</p>
+      <h2 id="examples">Examples</h2>
+      <p><strong>Everyday work.</strong> Create a category named Work. Add your project folder, the document you are working on, your team's website and a note with meeting links. Give your main program a hotkey. Press Windows + Space, then W, to open the Work submenu.</p>
+      <p><strong>A different set for each app.</strong> In Microsoft Word, press Ctrl + Alt + N, then Ctrl + Alt + A to add your templates folder and a note with your style rules. In your browser on your company's intranet, do the same for the pages you use most. Ctrl + Alt + M then gives you the right set wherever you are.</p>
+      <p><strong>Faster typing.</strong> Add auto strings for your email signature, your address, and replies you send often. Use the Immediate option for triggers that start with a symbol, such as <code>;sig</code>.</p>
+      <p><strong>Repeated key sequences.</strong> Add a Send Keystroke item for a sequence you use often, such as save followed by refresh.</p>
+      <p><strong>A toolkit on a USB drive.</strong> Put the program on the drive, open it and choose portable mode. Your menu, hotkeys and auto strings travel with the drive.</p>
+      <h2 id="help">Help</h2>
+      <ul>
+      <li>Email <a href="mailto:wayfinder@eyetechanalytics.com">wayfinder@eyetechanalytics.com</a></li>
+      <li>Call <a href="tel:+18593572940">(859) 357-2940</a></li>
+      <li>Source code and release notes on <a href="https://github.com/eyetechanalytics/Wayfinder">GitHub</a></li>
+      </ul>
+    </div>
+  </div>
+</section>
+<!-- /wp:html -->
+
+<!-- wp:html -->
+<section class="band cta-band" aria-labelledby="cta-h">
+  <div class="wrap cta-inner">
+    <h2 id="cta-h">Want help getting set up?</h2>
+    <p class="lead">I can walk you through Wayfinder and the rest of your setup in a one-on-one session. Getting-started questions are always free.</p>
+    <div class="btn-row">
+      <a class="btn btn-primary" href="/book/#intro">Book a free intro call</a>
+      <a class="btn btn-secondary" href="/contact/">Send a message</a>
+    </div>
+    <p class="muted">Or call <a href="tel:+18593572940">(859) 357-2940</a>.</p>
+  </div>
+</section>
+<!-- /wp:html -->
