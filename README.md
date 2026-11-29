@@ -35,9 +35,9 @@ Your items are stored as plain text files (`menu_items.txt`, `categories.txt`, `
 
 ## Updates
 
-Wayfinder Menu reads `Wayfinder_version.txt` and `RELEASE_NOTES.txt` from this repository's `main` branch, and downloads `wayfinder_menu.exe` from the matching release tag (for example `v2.3.0`). A downloaded update is installed only if Windows reports a valid signature from EyeTech Analytics LLC.
+Wayfinder Menu reads `Wayfinder_version.txt` and `RELEASE_NOTES.txt` from this repository's `main` branch and downloads `wayfinder_menu.exe` from the same place. A downloaded update is installed only if Windows reports a valid signature from EyeTech Analytics LLC and the file carries the announced version number.
 
-To publish a release: build and sign `wayfinder_menu.exe`, commit it with the source and `RELEASE_NOTES.txt`, create the tag `v<version>`, push the tag, and change `Wayfinder_version.txt` on `main` last. That file is what makes installed copies offer the update.
+To publish a release: set the version in `wayfinder_menu.ahk` (the `SetVersion` line and `CURRENT_VERSION`), build and sign `wayfinder_menu.exe`, then commit it together with the source, `RELEASE_NOTES.txt` and `Wayfinder_version.txt` in one push to `main`. `Wayfinder_version.txt` is what makes installed copies offer the update, so never push it ahead of the signed program.
 
 ## Build
 

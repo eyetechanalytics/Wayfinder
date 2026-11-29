@@ -7314,11 +7314,13 @@ WFX_RecreateShortcutNow(shortcutName := "Wayfinder Menu") {
 ;------------------------------------------------------------------------------
 ; UPDATES
 ;   Wayfinder Menu looks for a newer version a few seconds after it starts and
-;   when "Check for Updates" is chosen. Three small files on the public GitHub
-;   repository drive it:
-;     main/Wayfinder_version.txt        the latest version number, e.g. 2.3.0
-;     main/RELEASE_NOTES.txt            plain-text notes shown in the update window
-;     v<version>/wayfinder_menu.exe     the code-signed program for that release tag
+;   when "Check for Updates" is chosen. Three files on the main branch of the
+;   public GitHub repository drive it:
+;     Wayfinder_version.txt     the latest version number, e.g. 2.3.0
+;     RELEASE_NOTES.txt         plain-text notes shown in the update window
+;     wayfinder_menu.exe        the code-signed program
+;   A download is installed only if it is signed by EyeTech Analytics LLC and
+;   carries the version number that was announced.
 ;   The update window lists what changed and offers Update Now, Remind Me Later
 ;   (asks again in 7 days) and Skip This Version.
 ;------------------------------------------------------------------------------
@@ -7473,10 +7475,17 @@ WF_DownloadAndInstallUpdate(downloadURL, latestVersion) {
         if FileExist(tempExe)
             FileDelete(tempExe)
 
-        Download(downloadURL, tempExe)
+        Download(downloadURL . "?t=" . A_TickCount, tempExe)
 
         if (!FileExist(tempExe) || FileGetSize(tempExe) < 500000)
             throw Error("The downloaded update file is missing or too small.")
+
+        ; The server can lag a few minutes behind a new release. Never install
+        ; a file that is older than the version that was announced.
+        if (WF_IsNewerVersion(latestVersion, WF_GetExeVersion(tempExe))) {
+            try FileDelete(tempExe)
+            throw Error("The download server is still providing an older version. Please try again in a few minutes.")
+        }
 
         if (!WF_IsSignedByPublisher(tempExe)) {
             try FileDelete(tempExe)
@@ -7653,7 +7662,7 @@ WF_CheckForUpdate(manual := false) {
                 return
         }
 
-        downloadURL := WF_UpdateBase() . "v" . latestVersion . "/wayfinder_menu.exe"
+        downloadURL := WF_UpdateBase() . "main/wayfinder_menu.exe"
         if (A_IsCompiled && !WF_RemoteFileExists(downloadURL)) {
             if (manual)
                 MsgBox("Wayfinder Menu " . latestVersion . " has been announced but its download is not ready yet. Please try again later, or visit:`n"
