@@ -1,0 +1,33 @@
+Wayfinder Menu 2.3.0
+
+Important fix
+- The downloadable program (wayfinder_menu.exe) for version 2.2.0 stopped with an error as soon as it was started. This version starts normally. The script version was not affected.
+
+New
+- Update window. Wayfinder Menu now checks for a new version shortly after it starts. The window lists what changed and lets you update now, be reminded in a week, or skip that version. You can also choose Check for Updates from the Edit Menu or the tray icon menu.
+- The program is code-signed by EyeTech Analytics LLC, and an update is only installed if it carries that signature.
+- Tray icon menu with Show Menu, Settings, Quick Reference, Help, Check for Updates, About and Troubleshooting. A single click on the tray icon opens the main menu.
+- About window with the version number and contact links.
+
+Fixes
+- Hotkeys no longer stop working after you add, change or delete a hotkey, or reload your data. Before, the other custom hotkeys were switched off until Wayfinder Menu was restarted.
+- The tray icon now shows its tooltip with your launch hotkey and item counts.
+- Starting a newer download while an older copy is installed now offers to update the installed copy, instead of running two copies side by side.
+- Closing the first-time setup window without choosing now exits, instead of running with nowhere to save your items.
+- Data files edited in Notepad load correctly. Before, a category could be duplicated after editing a file by hand.
+- Data files are saved more safely, and the previous copy of each file is kept beside it as a .bak file.
+- Auto string replacements keep a space at the end if you typed one.
+- A website saved without https:// now opens instead of showing an error.
+- Two menu items with the same name both appear, and an item name containing "&" is shown as typed.
+- Starting Wayfinder Menu a second time replaces the running copy without asking.
+- The copy installed in Documents is no longer described as portable in Settings.
+
+Accessibility
+- Windows now follow your Windows colors, including high contrast themes. Before, they forced a white background, which could hide the text.
+- Wayfinder Menu windows can be reached with Alt+Tab.
+- Every menu command has its own access key, so one letter no longer matches several commands.
+- Settings shows hotkeys in words, for example Ctrl+Alt+M, and each Change button says which hotkey it changes.
+- Picture symbols were removed from the setup choices and the Add Separator command so screen readers read the labels cleanly.
+
+Other
+- The contact phone number is now the EyeTech Analytics office number, (859) 357-2940.
