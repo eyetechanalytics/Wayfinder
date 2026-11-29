@@ -26,6 +26,10 @@ All of these can be changed in Settings.
 
 See [RELEASE_NOTES.txt](RELEASE_NOTES.txt) for the full list.
 
+## User manual
+
+Read it online at https://eyetechanalytics.com/wayfinder/manual/ or in [Docs/wayfinder_menu_user_manual.md](Docs/wayfinder_menu_user_manual.md).
+
 ## Install
 
 - **Program:** download `wayfinder_menu.exe` and run it. The executable is code-signed by EyeTech Analytics LLC. On first run, choose to install it to `Documents\Wayfinder Menu` or to run it in portable mode.
